@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#28133f">
+  <title>28 Months With You 💜</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-page">
+  <div id="loader" aria-label="Loading">
+    <div class="loader-heart">♥</div>
+    <p class="mb-2">A little love is blooming...</p>
+    <div class="loader-line"><span></span></div>
+  </div>
+
+  <div class="fairy-dust" aria-hidden="true"></div>
+  <div class="tulip-garden background-tulip-garden" aria-label="Animated purple tulips">
+        <div class="tulip tulip-one"><i class="flower"><b></b></i><i class="stem"></i><i class="leaf leaf-left"></i><i class="leaf leaf-right"></i></div>
+        <div class="tulip tulip-two"><i class="flower"><b></b></i><i class="stem"></i><i class="leaf leaf-left"></i><i class="leaf leaf-right"></i></div>
+        <div class="tulip tulip-three"><i class="flower"><b></b></i><i class="stem"></i><i class="leaf leaf-left"></i><i class="leaf leaf-right"></i></div>
+        <div class="tulip tulip-four"><i class="flower"><b></b></i><i class="stem"></i><i class="leaf leaf-left"></i><i class="leaf leaf-right"></i></div>
+        <div class="tulip tulip-five"><i class="flower"><b></b></i><i class="stem"></i><i class="leaf leaf-left"></i><i class="leaf leaf-right"></i></div>
+        <div class="tulip tulip-six"><i class="flower"><b></b></i><i class="stem"></i><i class="leaf leaf-left"></i><i class="leaf leaf-right"></i></div>
+        <div class="tulip tulip-seven"><i class="flower"><b></b></i><i class="stem"></i><i class="leaf leaf-left"></i><i class="leaf leaf-right"></i></div>
+        <div class="garden-ground"></div>
+      </div>
+  <div class="ambient-glow glow-one"></div>
+  <div class="ambient-glow glow-two"></div>
+  <div id="hearts" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero-section container-fluid d-flex flex-column align-items-center justify-content-center text-center">
+      <div class="eyebrow"><span></span> ANOTHER MONTH, ANOTHER REASON TO LOVE YOU <span></span></div>
+      <p class="hero-kicker">To my favorite person</p>
+      <h1>Happy <em>28th</em><br>Monthsary</h1>
+      <p class="hero-subtitle">Twenty-eight months of choosing you, loving you, and growing together.</p>
+      <div class="hero-actions d-flex flex-wrap justify-content-center gap-3">
+        <a class="btn btn-lilac" href="#memories">Our little memories <span>↓</span></a>
+        <button class="btn btn-outline-lilac" id="openLetterBtn" type="button" onclick="window.startMonthsaryExperience()">A letter for you ♡</button>
+      </div>
+
+      <div class="scroll-hint"><span></span> SCROLL TO REVISIT OUR MOMENTS</div>
+    </section>
+
+    <section id="memories" class="memories-section container py-5">
+      <div class="section-heading text-center reveal">
+        <p class="eyebrow">A COLLECTION OF US</p>
+        <h2>Little moments, <em>big love.</em></h2>
+        <p>Every picture holds a piece of my favorite story.</p>
+      </div>
+      <div class="row g-4 justify-content-center gallery">
+        <div class="col-10 col-sm-6 col-lg-4"><figure class="memory-card reveal"><img src="image5.jpg" alt="One of our memories"><figcaption>my favorite view ♡</figcaption></figure></div>
+        <div class="col-10 col-sm-6 col-lg-4"><figure class="memory-card memory-offset reveal"><img src="image2.jpg" alt="One of our memories"><figcaption>you make life sweeter</figcaption></figure></div>
+        <div class="col-10 col-sm-6 col-lg-4"><figure class="memory-card reveal"><img src="image3.png" alt="One of our memories"><figcaption>another page of us</figcaption></figure></div>
+        <div class="col-10 col-sm-6 col-lg-4"><figure class="memory-card memory-offset reveal"><img src="image4.jpg" alt="One of our memories"><figcaption>my safe place</figcaption></figure></div>
+        <div class="col-10 col-sm-6 col-lg-4"><figure class="memory-card reveal"><img src="image1.jpg" alt="One of our memories"><figcaption>and still, it's you</figcaption></figure></div>
+      </div>
+      <div class="closing-note text-center reveal">
+        <div class="tiny-heart">♥</div>
+        <h3>Here's to more tomorrows with you.</h3>
+        <p>Distance, time, and every little challenge — I'd still choose you.</p>
+        <a class="btn btn-lilac mt-2" href="message.html">Open your letter <span>♡</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer text-center">MADE WITH ALL MY LOVE <span>♥</span> FOR YOU</footer>
+
+  <!-- The opening click starts the song and reveals this animated letter. -->
+  <audio id="monthsaryMusic" src="./Music.mp3" loop preload="auto"></audio>
+  <div class="modal fade love-modal" id="loveLetterModal" tabindex="-1" aria-labelledby="loveLetterTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+      <div class="modal-content letter-card">
+        <button type="button" class="btn-close letter-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        <div class="letter-top">A LITTLE LETTER, FROM MY HEART</div>
+        <h1 id="loveLetterTitle">Happy 28th Monthsary, my love. 💜</h1>
+        <p>First of all, I want to take this moment to appreciate you. Thank you for staying with me, for choosing me every single day, and for loving me even through the days when things aren't always easy.</p>
+        <p>I know it's not easy for us being in a long-distance relationship. There are times when we miss each other so much and wish we could do the simplest things together. But despite the distance, we continue to choose us, and that means everything to me.</p>
+        <p>Thank you for your patience, understanding, and for making me feel loved even from miles away. You are one of the most beautiful parts of my life, and I hope you never forget how special you are to me.</p>
+        <p>I miss your voice, your smile, your hugs, and all the little things that make you <em>you</em>. I look forward to the day when distance is no longer between us and I can make more memories right beside you.</p>
+        <p>Twenty-eight months together — filled with love, lessons, laughter, challenges, and countless reasons to keep choosing each other. I'm proud of us, and I'm grateful that I get to call you mine.</p>
+        <p>No matter how many miles are between us, my heart will keep finding its way to you. Here's to more monthsaries, more dreams, more adventures, and a future where we get to experience everything together.</p>
+        <p class="signoff">Happy 28th Monthsary, my love. I love you, always. ♡</p>
+        <div class="text-center mt-4"><span class="music-status" id="musicStatus">♫ tap the letter button to play our song</span><button type="button" id="retryMusicBtn">♫ Play our song</button></div>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
